@@ -1,0 +1,54 @@
+{
+  "DATA_NEWS": [
+    {
+      "title_news": "Liverpool vs. Man United",
+      "link_news": "<p>Pertarungan klasik <strong>Liga Premier</strong> akan segera tersaji. Liverpool akan menjamu rival abadinya, Manchester United, di Anfield. Kedua tim sedang dalam performa puncak, menjadikan ini laga yang wajib ditonton untuk menentukan siapa yang akan menguasai puncak klasemen.</p><p>Analisis taktis menunjukkan pertarungan kunci akan terjadi di lini tengah, di mana kapten kedua tim akan saling berhadapan.</p>",
+      "image_link": "file:///android_asset/image/sports_hero_liverpool.webp",
+      "author_name": "ESPN",
+      "author_image": "file:///android_asset/image/author_espn.webp",
+      "date_published": "Serie A - Champions League",
+      "read_time": "Live",
+      "category_news": "Soccer"
+    },
+    {
+      "title_news": "Khabib vs Poirier",
+      "link_news": "<p>UFC 242 kembali dengan pertarungan akbar: penyatuan gelar <strong>Lightweight Championship</strong>. Khabib Nurmagomedov, sang juara tak terkalahkan, akan berhadapan dengan juara interim, Dustin Poirier. Akankah rekor sempurna Khabib berlanjut?</p>",
+      "image_link": "file:///android_asset/image/sports_ufc.webp",
+      "author_name": "UFC",
+      "author_image": "file:///android_asset/image/author_ufc.webp",
+      "date_published": "Sunday, 7/9 - ESPN-C",
+      "read_time": "Upcoming",
+      "category_news": "MMA"
+    },
+    {
+      "title_news": "Barca Legends vs R. Madrid",
+      "link_news": "<p>Nostalgia El Clásico! Para legenda FC Barcelona, termasuk Ronaldinho, akan kembali ke lapangan untuk menghadapi para legenda Real Madrid dalam pertandingan amal yang spektakuler. Saksikan kembali sihir para maestro lapangan hijau.</p>",
+      "image_link": "file:///android_asset/image/sports_barca.webp",
+      "author_name": "FC Barcelona",
+      "author_image": "file:///android_asset/image/author_barca.webp",
+      "date_published": "Monday, 7/9 - ESPN-C",
+      "read_time": "Upcoming",
+      "category_news": "Soccer"
+    },
+    {
+      "title_news": "Lakers vs Warriors",
+      "link_news": "<p>Musim baru NBA dibuka dengan laga panas. LeBron James dan Lakers akan menghadapi Stephen Curry dan Warriors. Ini adalah pertarungan dinasti lama melawan kekuatan baru di Wilayah Barat.</p>",
+      "image_link": "file:///android_asset/image/sports_basketball.webp",
+      "author_name": "NBA",
+      "author_image": "file:///android_asset/image/author_nba.webp",
+      "date_published": "Tuesday, 7/10 - NBA TV",
+      "read_time": "Upcoming",
+      "category_news": "Basketball"
+    },
+    {
+      "title_news": "Green Bay Packers Season Opener",
+      "link_news": "<p>Musim NFL dimulai! Packers akan memulai kampanye mereka di Lambeau Field. Dengan quarterback baru, semua mata tertuju pada bagaimana serangan mereka akan beradaptasi. Musim ini sangat menentukan bagi masa depan tim.</p>",
+      "image_link": "file:///android_asset/image/sports_football.webp",
+      "author_name": "NFL",
+      "author_image": "file:///android_asset/image/author_nfl.webp",
+      "date_published": "Sunday, 7/9 - FOX",
+      "read_time": "Upcoming",
+      "category_news": "Football"
+    }
+  ]
+}
